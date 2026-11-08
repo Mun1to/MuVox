@@ -21,6 +21,15 @@ Turn your **voice** and your **PC's audio** into text, instantly and 100% offlin
 
 https://github.com/user-attachments/assets/b98eb03e-de11-45ea-8825-645253d8ad12
 
+## How it works
+
+<p align="center"><picture>
+<source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset=".github/readme/how-it-works-dark-narrow.svg">
+<source media="(max-width: 600px)" srcset=".github/readme/how-it-works-light-narrow.svg">
+<source media="(prefers-color-scheme: dark)" srcset=".github/readme/how-it-works-dark.svg">
+<img src=".github/readme/how-it-works-light.svg" alt="Open VoCript: Open VoCript (it lives in the system tray, next to the clock). Pick and download a transcription model: On first run, pick and download a transcription model. A short tour shows you the basics. To dictate: place your cursor where you want to type, press the dictation shortcut, speak and release. For your PC's audio: press the system-audio shortcut and VoCript transcribes whatever is playing.">
+</picture></p>
+
 **New: now available for Mac**, signed and notarized by Apple.
 
 ## What it does
@@ -56,7 +65,8 @@ to date for you.
 > signed with a paid certificate yet). Click **More info > Run anyway**, or take
 > the Store version, which never shows it.
 
-## Linux
+<details>
+<summary><b>Linux</b></summary>
 
 Download **[VoCript-x86_64.AppImage](https://github.com/Mun1to/VoCript/releases/latest/download/VoCript-x86_64.AppImage)**, make it executable and run it. No installation needed:
 
@@ -84,7 +94,10 @@ of carrying its own, which is where the AppImage runs into trouble there.
 > for now (dictating with the microphone works normally), and on **Wayland**
 > global shortcuts and auto-typing are limited; X11 is the smoother ride.
 
-## macOS
+</details>
+
+<details>
+<summary><b>macOS</b></summary>
 
 [Download the .dmg](https://github.com/Mun1to/VoCript/releases/latest/download/VoCript-arm64.dmg),
 open it and drag VoCript to Applications. It is signed with an Apple Developer
@@ -135,10 +148,15 @@ tccutil reset Accessibility com.vocript.app
 
 > Prefer to see all versions and files? They're on the [Releases page](https://github.com/Mun1to/VoCript/releases/latest).
 
-## Automatic updates
+</details>
+
+<details>
+<summary><b>Automatic updates</b></summary>
 
 VoCript updates **itself**: on launch it checks for a new version and, if there
 is one, installs it with a single click. No manual re-downloading.
+
+</details>
 
 ## How to use it
 
@@ -169,7 +187,8 @@ whatever you use. It is the same prompt in every public repository here, so you 
 > y te dirá en tu idioma qué hace este programa de verdad: qué envía por internet, qué toca
 > en tu ordenador y qué ejecuta al instalarse.
 
-## Building it yourself
+<details>
+<summary><b>Building it yourself</b></summary>
 
 VoCript is built with **Tauri 2** (Rust + React/TypeScript) and **Whisper.cpp**
 with GPU acceleration (Vulkan). Source code lives in [`vocript-src/`](vocript-src/).
@@ -180,6 +199,8 @@ bun install
 bun run tauri dev      # development (hot-reload)
 bun run tauri build    # production installer
 ```
+
+</details>
 
 ## Licence
 
@@ -196,12 +217,15 @@ and which is MIT too. Thanks for the great foundation.
 
 Found a security issue? See the [security policy](SECURITY.md).
 
-## Credits
+<details>
+<summary><b>Credits</b></summary>
 
 |  |  |
 |---|---|
 | [**Handy**](https://github.com/cjpais/Handy) | the project this one was forked from and which is MIT too. Thanks for the great foundation. |
 | [**Whisper.cpp**](https://github.com/ggerganov/whisper.cpp) | The transcription engine is [Whisper.cpp](https://github.com/ggerganov/whisper.cpp) by Georgi Gerganov. |
+
+</details>
 
 <br>
 
