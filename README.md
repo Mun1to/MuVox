@@ -1,70 +1,46 @@
 <div align="center">
 
-# 🎙️ VoCript
+<img src="brand/vocript-icon.svg" alt="VoCript" height="88">
 
-**Speak and it types.** Turn your **voice** and your **PC's audio** into text, instantly and 100% offline.
+# VoCript
 
-**New: now available for Mac**, signed and notarized by Apple.
+**Speak and it types.**
 
-🌍 [Español](README.es.md) · English
+Turn your **voice** and your **PC's audio** into text, instantly and 100% offline.
 
-<p>
-  <a href="https://vocript.app">
-    <img src="https://img.shields.io/badge/website-vocript.app-3b82f6?style=for-the-badge" alt="vocript.app" />
-  </a>
-  <a href="https://github.com/Mun1to/VoCript/releases/latest">
-    <img src="https://img.shields.io/github/v/release/Mun1to/VoCript?label=version&style=for-the-badge&color=3b82f6" alt="Latest release" />
-  </a>
-  <a href="LICENSE">
-    <img src="https://img.shields.io/badge/license-MIT-3b82f6?style=for-the-badge" alt="MIT license" />
-  </a>
-  <a href="SECURITY.md">
-    <img src="https://img.shields.io/badge/100%25-local%20%26%20private-22c55e?style=for-the-badge" alt="100% local and private" />
-  </a>
-</p>
+<a href="https://github.com/Mun1to/VoCript/releases/latest/download/VoCript-Setup.exe"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/download-windows-dark.svg"><img src=".github/readme/download-windows-light.svg" alt="Download VoCript for Windows"></picture></a>
+<a href="https://github.com/Mun1to/VoCript/releases/latest/download/VoCript-x86_64.AppImage"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/download-linux-dark.svg"><img src=".github/readme/download-linux-light.svg" alt="Download VoCript for Linux"></picture></a>
+<a href="https://github.com/Mun1to/VoCript/releases/latest/download/VoCript-arm64.dmg"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/readme/download-mac-dark.svg"><img src=".github/readme/download-mac-light.svg" alt="Download VoCript for macOS"></picture></a>
+<a href="https://apps.microsoft.com/detail/9P247C96LC72"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get VoCript from the Microsoft Store" height="52"></a>
 
-<p align="center">
-  <a href="https://github.com/Mun1to/VoCript/releases/latest/download/VoCript-Setup.exe">
-    <img src="brand/download-button-en.svg" alt="Download VoCript for Windows" width="260" height="59" />
-  </a>
-  <a href="https://github.com/Mun1to/VoCript/releases/latest/download/VoCript-x86_64.AppImage">
-    <img src="brand/download-button-linux-en.svg" alt="Download VoCript for Linux" width="260" height="59" />
-  </a>
-  <a href="https://github.com/Mun1to/VoCript/releases/latest/download/VoCript-arm64.dmg">
-    <img src="brand/download-button-mac-en.svg" alt="Download VoCript for macOS" width="260" height="59" />
-  </a>
-</p>
+[Licence MIT](LICENSE) · [100% local & private](SECURITY.md) · Windows, Linux and macOS
 
-<p align="center">
-  <a href="https://apps.microsoft.com/detail/9P247C96LC72">
-    <img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get VoCript from the Microsoft Store" width="216" height="59" />
-  </a>
-</p>
+[Website](https://vocript.app) · [Releases page](https://github.com/Mun1to/VoCript/releases/latest) · [Español](README.es.md)
 
 </div>
 
 https://github.com/user-attachments/assets/b98eb03e-de11-45ea-8825-645253d8ad12
 
-## ✨ What it does
+**New: now available for Mac**, signed and notarized by Apple.
+
+## What it does
 
 VoCript listens to your **voice** (or the **audio playing on your PC**) and turns it into text **right where your cursor is**, in any app. All recognition happens **on your device**: no accounts, no cloud, no waiting.
 
-- 🎤 **Voice dictation**: press a shortcut, speak, and the text types itself into whatever app you're using.
-- 🔊 **System audio**: transcribe what's playing on your PC (a video, a call, a meeting) or a specific app, and optionally tag where it came from.
-- ⚡ **Live transcription**: watch the text appear word by word in a floating bubble as you speak or play audio.
-- 📁 **Files to text or subtitles**: drop in an audio or video file and get plain text or `.srt` subtitles.
-- 🎯 **Accuracy your way**: a **personal dictionary** of exact replacements plus **custom words** that fix names or jargon by how they sound (with CSV import/export).
-- 💼 **Work profiles**: *Normal*, *Coding* (dictate symbols: "at sign" → `@`, "semicolon" → `;`) or *Custom* with your own commands.
-- 🌍 **Multi-language**: interface in 20 languages and transcription in dozens, with a **quick language switch** (app and model at once). Tuned for Spanish accents and punctuation.
-- 🕑 **History**: keeps your transcriptions and lets you replay the original audio anytime.
-- 🎨 **Make it yours**: light, dark or **automatic (follows your system)** theme. On first launch it picks up your device's **language and theme**, then a quick guided tour shows you the basics.
-- 🔒 **100% local**: no telemetry, with automatic, signed updates.
+|  |  |
+|---|---|
+| **Voice dictation** | press a shortcut, speak, and the text types itself into whatever app you're using. |
+| **System audio** | transcribe what's playing on your PC (a video, a call, a meeting) or a specific app, and optionally tag where it came from. |
+| **Live transcription** | watch the text appear word by word in a floating bubble as you speak or play audio. |
+| **Files to text or subtitles** | drop in an audio or video file and get plain text or `.srt` subtitles. |
+| **Accuracy your way** | a **personal dictionary** of exact replacements plus **custom words** that fix names or jargon by how they sound (with CSV import/export). |
+| **Work profiles** | *Normal*, *Coding* (dictate symbols: "at sign" > `@`, "semicolon" > `;`) or *Custom* with your own commands. |
+| **Multi-language** | interface in 20 languages and transcription in dozens, with a **quick language switch** (app and model at once). Tuned for Spanish accents and punctuation. |
+| **History** | keeps your transcriptions and lets you replay the original audio anytime. |
+| **Make it yours** | light, dark or **automatic (follows your system)** theme. On first launch it picks up your device's **language and theme**, then a quick guided tour shows you the basics. |
+| **100% local** | no telemetry, with automatic, signed updates. |
 
----
-
-## ⬇️ Download
-
-### Windows
+## Windows
 
 **From the Microsoft Store**, the easiest way and the one Windows never warns
 about: **[get VoCript](https://apps.microsoft.com/detail/9P247C96LC72)**. It installs in one click and the Store keeps it up
@@ -77,10 +53,10 @@ to date for you.
 3. Follow the steps. Done!
 
 > Windows may show an "unknown publisher" warning on this one (the app isn't
-> signed with a paid certificate yet). Click **More info → Run anyway**, or take
+> signed with a paid certificate yet). Click **More info > Run anyway**, or take
 > the Store version, which never shows it.
 
-### Linux
+## Linux
 
 Download **[VoCript-x86_64.AppImage](https://github.com/Mun1to/VoCript/releases/latest/download/VoCript-x86_64.AppImage)**, make it executable and run it. No installation needed:
 
@@ -108,7 +84,7 @@ of carrying its own, which is where the AppImage runs into trouble there.
 > for now (dictating with the microphone works normally), and on **Wayland**
 > global shortcuts and auto-typing are limited; X11 is the smoother ride.
 
-### macOS
+## macOS
 
 [Download the .dmg](https://github.com/Mun1to/VoCript/releases/latest/download/VoCript-arm64.dmg),
 open it and drag VoCript to Applications. It is signed with an Apple Developer
@@ -153,44 +129,35 @@ tccutil reset Accessibility com.vocript.app
 
 </details>
 
-> ⚠️ **macOS support is young.** It has been installed and used on a real Mac,
+> **macOS support is young.** It has been installed and used on a real Mac,
 > but on far fewer machines than Windows, so if something misbehaves please
 > [open an issue](https://github.com/Mun1to/VoCript/issues/new).
 
-> 💡 Prefer to see all versions and files? They're on the [Releases page](https://github.com/Mun1to/VoCript/releases/latest).
+> Prefer to see all versions and files? They're on the [Releases page](https://github.com/Mun1to/VoCript/releases/latest).
 
-## 🔄 Automatic updates
+## Automatic updates
 
 VoCript updates **itself**: on launch it checks for a new version and, if there
 is one, installs it with a single click. No manual re-downloading.
 
----
+## How to use it
 
-## ⌨️ How to use it
+The text appears where your cursor was. Switch modes and shortcuts from the **header** or in **Settings > General**.
 
-1. Open VoCript (it lives in the system tray, next to the clock).
-2. On first run, pick and download a transcription model. A short tour shows you the basics.
-3. **To dictate:** place your cursor where you want to type, press the **dictation shortcut**, speak and release.
-4. **For your PC's audio:** press the **system-audio shortcut** and VoCript transcribes whatever is playing.
-
-The text appears where your cursor was. Switch modes and shortcuts from the **header** or in **Settings → General**.
-
-## 🔒 Privacy
+## Privacy
 
 VoCript runs **100% locally**. No accounts, no cloud, no telemetry: your voice
 and transcriptions **never leave your computer**. Optional cloud AI
 post-processing is off by default.
 
-> 🛡️ **Security-reviewed.** VoCript has passed a security review with _no
+> **Security-reviewed.** VoCript has passed a security review with _no
 > critical vulnerabilities_: 100% local recognition, no command injection,
 > signed updates (minisign) and a restricted webview (CSP). Read the
 > [full security model](SECURITY.md).
 
----
+## Don't trust it, check it
 
-## 🔍 Don't trust it, check it
-
-Open source only helps if somebody actually reads the code, and almost nobody does. So
+Published code only helps if somebody actually reads it, and almost nobody does. So
 instead of asking you to trust this project, here is the prompt to check it: point your own
 AI agent at this repository and get a security report, in your language, in a few minutes,
 even if you do not know how to program.
@@ -202,7 +169,7 @@ whatever you use. It is the same prompt in every public repository here, so you 
 > y te dirá en tu idioma qué hace este programa de verdad: qué envía por internet, qué toca
 > en tu ordenador y qué ejecuta al instalarse.
 
-## 🛠️ For developers
+## Building it yourself
 
 VoCript is built with **Tauri 2** (Rust + React/TypeScript) and **Whisper.cpp**
 with GPU acceleration (Vulkan). Source code lives in [`vocript-src/`](vocript-src/).
@@ -214,7 +181,7 @@ bun run tauri dev      # development (hot-reload)
 bun run tauri build    # production installer
 ```
 
-## 📄 License & credits
+## Licence
 
 VoCript is free software under the [MIT](LICENSE) license.
 
@@ -227,15 +194,15 @@ Copyright (c) 2025 [CJ Pais](https://github.com/cjpais), for
 [Handy](https://github.com/cjpais/Handy), the project this one was forked from
 and which is MIT too. Thanks for the great foundation.
 
-The transcription engine is
-[Whisper.cpp](https://github.com/ggerganov/whisper.cpp) by Georgi Gerganov.
-
 Found a security issue? See the [security policy](SECURITY.md).
 
----
+## Credits
 
-<div align="center">
+|  |  |
+|---|---|
+| [**Handy**](https://github.com/cjpais/Handy) | the project this one was forked from and which is MIT too. Thanks for the great foundation. |
+| [**Whisper.cpp**](https://github.com/ggerganov/whisper.cpp) | The transcription engine is [Whisper.cpp](https://github.com/ggerganov/whisper.cpp) by Georgi Gerganov. |
 
-Made by **[Munito (Munir Torres)](https://munito.dev)**
+<br>
 
-</div>
+<p align="center">Made by <a href="https://munito.dev"><b>Munir Torres</b></a>. Also by him: <a href="https://adeorq.com">Adeorq</a> · <a href="https://winshotx.com">winshotx</a> · <a href="https://github.com/Mun1to/Expoal">Expoal</a> · <a href="https://github.com/Mun1to/hotkeyconfig">hotkeyconfig</a> · <a href="https://github.com/Mun1to/froede">froede</a></p>
