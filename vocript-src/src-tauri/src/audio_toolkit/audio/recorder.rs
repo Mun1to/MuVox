@@ -997,7 +997,8 @@ fn run_consumer(
             }
             if stray > 0 {
                 log::warn!(
-                    "Capture device delivered {stray} samples while stopped;                      this platform does not honour pausing a stream"
+                    "Capture device delivered {stray} samples while stopped; \
+                     this platform does not honour pausing a stream"
                 );
             }
 
