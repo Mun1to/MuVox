@@ -83,31 +83,6 @@ const storeChoices = (choices: Choices) => {
   }
 };
 
-/**
- * Picks `_one` or `_other` by hand. The translation files only have those two,
- * and with `count` alone i18next asks Russian, Polish or Arabic for "few" or
- * "many", finds nothing and falls back to English. Here `_other` is written to
- * fit every count that is not "one" in that language.
- */
-const usePlural = () => {
-  const { t, i18n } = useTranslation();
-  return useCallback(
-    (key: string, count: number, vars: Record<string, unknown> = {}) => {
-      let category = "other";
-      try {
-        category = new Intl.PluralRules(i18n.language).select(count);
-      } catch {
-        // An unknown locale code: "other" reads fine for any number.
-      }
-      return t(`${key}_${category === "one" ? "one" : "other"}`, {
-        ...vars,
-        count,
-      });
-    },
-    [t, i18n.language],
-  );
-};
-
 /** Crops the chosen file to a centred square and shrinks it. */
 const readPhoto = (file: File): Promise<string> =>
   new Promise((resolve, reject) => {
@@ -175,7 +150,6 @@ export const ShareCardDialog: React.FC<ShareCardDialogProps> = ({
   onClose,
 }) => {
   const { t, i18n } = useTranslation();
-  const plural = usePlural();
   const [choices, setChoices] = useState<Choices>(loadChoices);
   const [photo, setPhoto] = useState<HTMLImageElement | null>(null);
   const [busy, setBusy] = useState(false);
@@ -264,7 +238,7 @@ export const ShareCardDialog: React.FC<ShareCardDialogProps> = ({
     if (choices.show.best) {
       cards.push({
         label: upper(t("today.share.card.best")),
-        value: plural("activity.dayCount", stats.longest_streak),
+        value: t("activity.dayCount", { count: stats.longest_streak }),
       });
     }
 
@@ -279,7 +253,7 @@ export const ShareCardDialog: React.FC<ShareCardDialogProps> = ({
         )}`,
       ),
       streak: number(streak),
-      streakLabel: plural("today.share.card.streak", streak),
+      streakLabel: t("today.share.card.streak", { count: streak }),
       stats: cards,
       heat: choices.show.activity ? heatLevels(stats.days) : null,
       footerHint: t("today.share.card.footer"),
@@ -287,7 +261,7 @@ export const ShareCardDialog: React.FC<ShareCardDialogProps> = ({
       rtl: i18n.dir(lang) === "rtl",
       font: getComputedStyle(document.body).fontFamily || "sans-serif",
     };
-  }, [stats, choices, photo, t, i18n, plural]);
+  }, [stats, choices, photo, t, i18n]);
 
   /** The card without its light, redrawn only when what it shows changes. */
   const baseRef = useRef<HTMLCanvasElement | null>(null);
