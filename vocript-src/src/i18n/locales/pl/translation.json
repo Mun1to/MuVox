@@ -131,16 +131,7 @@
     }
   },
   "onboarding": {
-    "subtitle": "Aby rozpocząć, wybierz model transkrypcji",
     "recommended": "Polecane",
-    "installed": {
-      "title": "Masz już zainstalowane modele",
-      "description_one": "Znaleźliśmy {{count}} model transkrypcji na Twoim urządzeniu. Kontynuować z nim czy pobrać nowy?",
-      "description_other": "Znaleźliśmy {{count}} modeli transkrypcji na Twoim urządzeniu. Kontynuować z nimi czy pobrać nowy?",
-      "description_few": "Znaleźliśmy {{count}} modele transkrypcji na Twoim urządzeniu. Kontynuować z nimi czy pobrać nowy?",
-      "continue": "Kontynuuj z tym, co mam",
-      "downloadNew": "Pobierz nowy"
-    },
     "download": "Pobierz",
     "downloading": "Pobieranie...",
     "customModelDescription": "Nieoficjalnie wspierane",
@@ -363,16 +354,11 @@
         "body": "I ostatni akcent: przełącz między jasnym a ciemnym motywem. To cały nagłówek! 🎨"
       }
     },
-    "chooseLanguage": "W jakim języku będziesz dyktować?",
     "otherLanguage": "Inny język…",
     "why": {
       "specialist": "Ten model powstał specjalnie dla języka {{language}}, więc trafia lepiej niż uniwersalne i szybciej się pobiera.",
       "balanced": "To najlepszy kompromis między dokładnością, szybkością i rozmiarem pobierania dla języka {{language}}."
     },
-    "changeLater": "Model możesz zmienić w każdej chwili w ustawieniach.",
-    "showOtherModels_one": "Pokaż drugi model",
-    "showOtherModels_other": "Pokaż pozostałe modele ({{count}})",
-    "hideOtherModels": "Ukryj pozostałe modele",
     "first": {
       "next": "Dalej",
       "back": "Wstecz",
@@ -904,17 +890,6 @@
         "title": "Implementacja klawiatury",
         "description": "Wybierz backend dla skrótów klawiaturowych.",
         "bindingsReset": "Skróty klawiaturowe były niekompatybilne i zostały zresetowane do wartości domyślnych"
-      },
-      "paths": {
-        "title": "Lokalizacja plików",
-        "description": "Gdzie VoCript trzyma twoje dane i gdzie jest zainstalowana ta kopia",
-        "logs": "Dzienniki:",
-        "runningFrom": "Uruchomiono z:",
-        "updatesGoTo": "Aktualizacje instalują się w:",
-        "mismatch": "Te dwie ścieżki się nie zgadzają: aktualizacja zainstalowałaby się w folderze, którego nigdy nie otwierasz, a ta kopia zostałaby dokładnie taka sama.",
-        "appData": "Dane aplikacji:",
-        "models": "Modele:",
-        "settings": "Ustawienia:"
       },
       "pasteDelay": {
         "title": "Opóźnienie wklejania",

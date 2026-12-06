@@ -282,16 +282,7 @@
         "body": "Y el toque final: cambia entre tema claro y oscuro. ¡Y ese es todo el header! 🎨"
       }
     },
-    "subtitle": "Para comenzar, elige un modelo de transcripción",
-    "chooseLanguage": "¿En qué idioma vas a dictar?",
     "recommended": "Recomendado",
-    "installed": {
-      "title": "Ya tienes modelos instalados",
-      "description_one": "Hemos detectado {{count}} modelo de transcripción en tu equipo. ¿Continúas con él o descargas uno nuevo?",
-      "description_other": "Hemos detectado {{count}} modelos de transcripción en tu equipo. ¿Continúas con ellos o descargas uno nuevo?",
-      "continue": "Continuar con los que tengo",
-      "downloadNew": "Descargar uno nuevo"
-    },
     "download": "Descargar",
     "downloading": "Descargando...",
     "customModelDescription": "Sin soporte oficial",
@@ -399,10 +390,6 @@
       "specialist": "Este está hecho justo para {{language}}, así que acierta más que los generales y encima se descarga antes.",
       "balanced": "Es el que mejor equilibra acierto, velocidad y tamaño de descarga para {{language}}."
     },
-    "changeLater": "Puedes cambiar de modelo cuando quieras, en Ajustes.",
-    "showOtherModels_one": "Ver el otro modelo",
-    "showOtherModels_other": "Ver los otros {{count}} modelos",
-    "hideOtherModels": "Ocultar los otros modelos",
     "first": {
       "next": "Siguiente",
       "back": "Atrás",
@@ -966,17 +953,6 @@
         "title": "Implementación del teclado",
         "description": "Elige el sistema que gestiona los atajos de teclado.",
         "bindingsReset": "Los atajos de teclado eran incompatibles y se restablecieron a los valores predeterminados"
-      },
-      "paths": {
-        "title": "Ubicación de los archivos",
-        "description": "Dónde guarda VoCript tus datos y dónde está instalada esta copia",
-        "logs": "Registros:",
-        "runningFrom": "Se ejecuta desde:",
-        "updatesGoTo": "Las actualizaciones se instalan en:",
-        "mismatch": "Estas dos no coinciden: una actualización se instalaría en una carpeta que nunca abres y esta copia se quedaría exactamente igual.",
-        "appData": "Datos de la Aplicación:",
-        "models": "Modelos:",
-        "settings": "Configuración:"
       },
       "pasteDelay": {
         "title": "Retraso de pegado",

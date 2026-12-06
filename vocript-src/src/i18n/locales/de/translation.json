@@ -131,15 +131,7 @@
     }
   },
   "onboarding": {
-    "subtitle": "Wähle ein Transkriptionsmodell, um loszulegen",
     "recommended": "Empfohlen",
-    "installed": {
-      "title": "Du hast bereits Modelle installiert",
-      "description_one": "Wir haben {{count}} Transkriptionsmodell auf deinem Gerät gefunden. Damit fortfahren oder ein neues herunterladen?",
-      "description_other": "Wir haben {{count}} Transkriptionsmodelle auf deinem Gerät gefunden. Damit fortfahren oder ein neues herunterladen?",
-      "continue": "Mit dem Vorhandenen fortfahren",
-      "downloadNew": "Neues herunterladen"
-    },
     "download": "Herunterladen",
     "downloading": "Wird heruntergeladen...",
     "customModelDescription": "Nicht offiziell unterstützt",
@@ -362,16 +354,11 @@
         "body": "Und der letzte Schliff: zwischen hellem und dunklem Design wechseln. Das war die ganze Kopfleiste! 🎨"
       }
     },
-    "chooseLanguage": "In welcher Sprache möchtest du diktieren?",
     "otherLanguage": "Andere Sprache…",
     "why": {
       "specialist": "Dieses Modell ist eigens für {{language}} gebaut, trifft dort also besser als die Allzweckmodelle und ist schneller geladen.",
       "balanced": "Es bietet für {{language}} das beste Verhältnis aus Genauigkeit, Tempo und Downloadgröße."
     },
-    "changeLater": "Du kannst das Modell jederzeit in den Einstellungen wechseln.",
-    "showOtherModels_one": "Das andere Modell anzeigen",
-    "showOtherModels_other": "Die anderen {{count}} Modelle anzeigen",
-    "hideOtherModels": "Andere Modelle ausblenden",
     "first": {
       "next": "Weiter",
       "back": "Zurück",
@@ -903,17 +890,6 @@
         "title": "Tastatur-Implementierung",
         "description": "Wähle das Backend für Tastaturkürzel.",
         "bindingsReset": "Tastaturkürzel waren inkompatibel und wurden auf die Standardwerte zurückgesetzt"
-      },
-      "paths": {
-        "title": "Speicherorte",
-        "description": "Wo VoCript Ihre Daten ablegt und wo diese Kopie installiert ist",
-        "logs": "Protokolle:",
-        "runningFrom": "Läuft aus:",
-        "updatesGoTo": "Updates werden installiert nach:",
-        "mismatch": "Diese beiden stimmen nicht überein: ein Update würde in einen Ordner installiert, den Sie nie öffnen, und diese Kopie bliebe genau so, wie sie ist.",
-        "appData": "App-Daten:",
-        "models": "Modelle:",
-        "settings": "Einstellungen:"
       },
       "pasteDelay": {
         "title": "Einfügeverzögerung",

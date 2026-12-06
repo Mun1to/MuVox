@@ -282,16 +282,7 @@
         "body": "And the final touch: flip between light and dark theme. That's the whole header! 🎨"
       }
     },
-    "subtitle": "To get started, choose a transcription model",
-    "chooseLanguage": "What language will you dictate in?",
     "recommended": "Recommended",
-    "installed": {
-      "title": "You already have models installed",
-      "description_one": "We found {{count}} transcription model already on your device. Continue with it, or download a new one?",
-      "description_other": "We found {{count}} transcription models already on your device. Continue with them, or download a new one?",
-      "continue": "Continue with what I have",
-      "downloadNew": "Download a new one"
-    },
     "download": "Download",
     "downloading": "Downloading...",
     "customModelDescription": "Not officially supported",
@@ -399,10 +390,6 @@
       "specialist": "This one is built specifically for {{language}}, so it gets more right than the all-purpose models, and it downloads faster.",
       "balanced": "It strikes the best balance of accuracy, speed and download size for {{language}}."
     },
-    "changeLater": "You can switch models whenever you like, in Settings.",
-    "showOtherModels_one": "Show the other model",
-    "showOtherModels_other": "Show the other {{count}} models",
-    "hideOtherModels": "Hide the other models",
     "first": {
       "next": "Next",
       "back": "Back",
@@ -966,17 +953,6 @@
         "title": "Keyboard Implementation",
         "description": "Choose the keyboard shortcut backend.",
         "bindingsReset": "Keyboard shortcuts were incompatible and reset to defaults"
-      },
-      "paths": {
-        "title": "File locations",
-        "description": "Where VoCript keeps your data and where this copy is installed",
-        "logs": "Logs:",
-        "runningFrom": "Running from:",
-        "updatesGoTo": "Updates install into:",
-        "mismatch": "These two do not match: an update would install into a folder you never open, and this copy would stay exactly as it is.",
-        "appData": "App Data:",
-        "models": "Models:",
-        "settings": "Settings:"
       },
       "pasteDelay": {
         "title": "Paste Delay",

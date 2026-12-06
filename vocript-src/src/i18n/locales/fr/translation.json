@@ -131,15 +131,7 @@
     }
   },
   "onboarding": {
-    "subtitle": "Pour commencer, choisissez un modèle de transcription",
     "recommended": "Recommandé",
-    "installed": {
-      "title": "Vous avez déjà des modèles installés",
-      "description_one": "Nous avons trouvé {{count}} modèle de transcription déjà présent sur votre appareil. Continuer avec celui-ci ou en télécharger un nouveau ?",
-      "description_other": "Nous avons trouvé {{count}} modèles de transcription déjà présents sur votre appareil. Continuer avec ceux-ci ou en télécharger un nouveau ?",
-      "continue": "Continuer avec ce que j'ai",
-      "downloadNew": "Télécharger un nouveau"
-    },
     "download": "Télécharger",
     "downloading": "Téléchargement...",
     "customModelDescription": "Non officiellement pris en charge",
@@ -362,16 +354,11 @@
         "body": "Et la touche finale : passer du thème clair au sombre. Et voilà tout l'en-tête ! 🎨"
       }
     },
-    "chooseLanguage": "Dans quelle langue allez-vous dicter ?",
     "otherLanguage": "Une autre langue…",
     "why": {
       "specialist": "Celui-ci est conçu spécialement pour {{language}} : il se trompe moins que les modèles polyvalents et se télécharge plus vite.",
       "balanced": "C'est le meilleur compromis entre précision, rapidité et taille de téléchargement pour {{language}}."
     },
-    "changeLater": "Vous pouvez changer de modèle quand vous voulez, dans les réglages.",
-    "showOtherModels_one": "Voir l'autre modèle",
-    "showOtherModels_other": "Voir les {{count}} autres modèles",
-    "hideOtherModels": "Masquer les autres modèles",
     "first": {
       "next": "Suivant",
       "back": "Retour",
@@ -903,17 +890,6 @@
         "title": "Gestion du clavier",
         "description": "Choisissez le système des raccourcis clavier.",
         "bindingsReset": "Raccourcis clavier étaient incompatibles et ont été réinitialisés aux valeurs par défaut"
-      },
-      "paths": {
-        "title": "Emplacement des fichiers",
-        "description": "Où VoCript conserve vos données et où cette copie est installée",
-        "logs": "Journaux :",
-        "runningFrom": "Exécuté depuis :",
-        "updatesGoTo": "Les mises à jour s'installent dans :",
-        "mismatch": "Ces deux chemins ne correspondent pas : une mise à jour s'installerait dans un dossier que vous n'ouvrez jamais, et cette copie resterait exactement telle quelle.",
-        "appData": "Données de l'application :",
-        "models": "Modèles :",
-        "settings": "Paramètres :"
       },
       "pasteDelay": {
         "title": "Délai de collage",

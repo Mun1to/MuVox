@@ -598,7 +598,6 @@ pub fn run(cli_args: CliArgs) {
             commands::is_portable,
             commands::is_packaged,
             commands::install_location_mismatch,
-            commands::install_paths,
             commands::get_app_dir_path,
             commands::get_app_settings,
             commands::get_default_settings,

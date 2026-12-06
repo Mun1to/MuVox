@@ -91,10 +91,6 @@ const LECTURAS: Record<string, Manejador> = {
   is_laptop: () => false,
   has_custom_overlay_position: () => false,
   install_location_mismatch: () => null,
-  install_paths: () => ({
-    running_from: "C:\\Program Files\\VoCript",
-    updates_go_to: "C:\\Program Files\\VoCript",
-  }),
 
   get_available_accelerators: () => ({
     whisper: ["auto", "cpu", "gpu"],

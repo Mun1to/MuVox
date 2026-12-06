@@ -131,16 +131,7 @@
     }
   },
   "onboarding": {
-    "subtitle": "Pro začátek vyberte model pro přepis",
     "recommended": "Doporučeno",
-    "installed": {
-      "title": "Už máte nainstalované modely",
-      "description_one": "Na vašem zařízení jsme našli {{count}} přepisovací model. Chcete pokračovat s ním, nebo stáhnout nový?",
-      "description_other": "Na vašem zařízení jsme našli {{count}} přepisovacích modelů. Chcete pokračovat s nimi, nebo stáhnout nový?",
-      "description_few": "Na vašem zařízení jsme našli {{count}} přepisovací modely. Chcete pokračovat s nimi, nebo stáhnout nový?",
-      "continue": "Pokračovat s tím, co mám",
-      "downloadNew": "Stáhnout nový"
-    },
     "download": "Stáhnout",
     "downloading": "Stahování...",
     "customModelDescription": "Oficiálně nepodporováno",
@@ -363,16 +354,11 @@
         "body": "A poslední detail: přepni mezi světlým a tmavým motivem. A to je celé záhlaví! 🎨"
       }
     },
-    "chooseLanguage": "V jakém jazyce budete diktovat?",
     "otherLanguage": "Jiný jazyk…",
     "why": {
       "specialist": "Tenhle model je udělaný přímo pro jazyk {{language}}, takže trefí víc než univerzální a stáhne se rychleji.",
       "balanced": "Je to nejlepší poměr přesnosti, rychlosti a velikosti stahování pro jazyk {{language}}."
     },
-    "changeLater": "Model můžeš kdykoli změnit v nastavení.",
-    "showOtherModels_one": "Zobrazit druhý model",
-    "showOtherModels_other": "Zobrazit další modely ({{count}})",
-    "hideOtherModels": "Skrýt ostatní modely",
     "first": {
       "next": "Dál",
       "back": "Zpět",
@@ -904,17 +890,6 @@
         "title": "Implementace klávesnice",
         "description": "Zvolte backend pro klávesové zkratky.",
         "bindingsReset": "Klávesové zkratky byly nekompatibilní a byly obnoveny na výchozí hodnoty"
-      },
-      "paths": {
-        "title": "Umístění souborů",
-        "description": "Kde VoCript uchovává vaše data a kde je nainstalována tato kopie",
-        "logs": "Protokoly:",
-        "runningFrom": "Spuštěno z:",
-        "updatesGoTo": "Aktualizace se instalují do:",
-        "mismatch": "Tyto dvě cesty se neshodují: aktualizace by se nainstalovala do složky, kterou nikdy neotvíráte, a tato kopie by zůstala přesně stejná.",
-        "appData": "Data aplikace:",
-        "models": "Modely:",
-        "settings": "Nastavení:"
       },
       "pasteDelay": {
         "title": "Zpoždění vložení",

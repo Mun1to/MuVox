@@ -131,15 +131,7 @@
     }
   },
   "onboarding": {
-    "subtitle": "Per cominciare, scegli un modello di riconoscimento vocale",
     "recommended": "Raccomandato",
-    "installed": {
-      "title": "Hai già dei modelli installati",
-      "description_one": "Abbiamo trovato {{count}} modello di trascrizione già presente sul tuo dispositivo. Vuoi continuare con quello o scaricarne uno nuovo?",
-      "description_other": "Abbiamo trovato {{count}} modelli di trascrizione già presenti sul tuo dispositivo. Vuoi continuare con quelli o scaricarne uno nuovo?",
-      "continue": "Continua con quelli che ho",
-      "downloadNew": "Scarica uno nuovo"
-    },
     "download": "Scarica",
     "downloading": "Download in corso...",
     "customModelDescription": "Non ufficialmente supportato",
@@ -362,16 +354,11 @@
         "body": "E il tocco finale: passa dal tema chiaro a quello scuro. Ed ecco tutta l'intestazione! 🎨"
       }
     },
-    "chooseLanguage": "In quale lingua vuoi dettare?",
     "otherLanguage": "Un'altra lingua…",
     "why": {
       "specialist": "Questo è costruito apposta per {{language}}, quindi azzecca più dei modelli generici e si scarica prima.",
       "balanced": "È il miglior equilibrio tra precisione, velocità e dimensione del download per {{language}}."
     },
-    "changeLater": "Puoi cambiare modello quando vuoi, nelle impostazioni.",
-    "showOtherModels_one": "Mostra l'altro modello",
-    "showOtherModels_other": "Mostra gli altri {{count}} modelli",
-    "hideOtherModels": "Nascondi gli altri modelli",
     "first": {
       "next": "Avanti",
       "back": "Indietro",
@@ -903,17 +890,6 @@
         "title": "Implementazione tastiera",
         "description": "Scegli il backend per le scorciatoie da tastiera.",
         "bindingsReset": "Le scorciatoie da tastiera erano incompatibili e sono state ripristinate ai valori predefiniti"
-      },
-      "paths": {
-        "title": "Posizione dei file",
-        "description": "Dove VoCript conserva i tuoi dati e dov'è installata questa copia",
-        "logs": "Registri:",
-        "runningFrom": "In esecuzione da:",
-        "updatesGoTo": "Gli aggiornamenti si installano in:",
-        "mismatch": "Questi due percorsi non coincidono: un aggiornamento verrebbe installato in una cartella che non apri mai, e questa copia resterebbe esattamente com'è.",
-        "appData": "Dati App:",
-        "models": "Modelli:",
-        "settings": "Impostazioni:"
       },
       "pasteDelay": {
         "title": "Ritardo incolla",

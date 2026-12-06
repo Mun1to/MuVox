@@ -131,15 +131,7 @@
     }
   },
   "onboarding": {
-    "subtitle": "開始するには、文字起こしモデルを選択してください",
     "recommended": "おすすめ",
-    "installed": {
-      "title": "すでにモデルがインストールされています",
-      "description_one": "お使いのデバイスに文字起こしモデルが{{count}}個見つかりました。このまま続けますか、それとも新しいモデルをダウンロードしますか？",
-      "description_other": "お使いのデバイスに文字起こしモデルが{{count}}個見つかりました。このまま続けますか、それとも新しいモデルをダウンロードしますか？",
-      "continue": "今あるモデルで続ける",
-      "downloadNew": "新しいモデルをダウンロード"
-    },
     "download": "ダウンロード",
     "downloading": "ダウンロード中...",
     "customModelDescription": "公式サポート対象外",
@@ -362,16 +354,11 @@
         "body": "最後の仕上げ：ライトとダークのテーマを切り替え。これでヘッダーは全部です！🎨"
       }
     },
-    "chooseLanguage": "どの言語で音声入力しますか？",
     "otherLanguage": "ほかの言語…",
     "why": {
       "specialist": "これは{{language}}専用に作られたモデルなので、汎用モデルより正確で、ダウンロードも速く終わります。",
       "balanced": "{{language}}では、正確さと速さとダウンロード容量のバランスがいちばん取れています。"
     },
-    "changeLater": "モデルは設定からいつでも変えられます。",
-    "showOtherModels_one": "ほかのモデルを表示",
-    "showOtherModels_other": "ほかの{{count}}件のモデルを表示",
-    "hideOtherModels": "ほかのモデルを隠す",
     "first": {
       "next": "次へ",
       "back": "戻る",
@@ -903,17 +890,6 @@
         "title": "キーボード実装",
         "description": "キーボードショートカットのバックエンドを選択してください。",
         "bindingsReset": "キーボードショートカットに互換性がなかったため、デフォルトにリセットされました"
-      },
-      "paths": {
-        "title": "ファイルの場所",
-        "description": "VoCript がデータを保存している場所と、このコピーがインストールされている場所",
-        "logs": "ログ:",
-        "runningFrom": "実行元:",
-        "updatesGoTo": "更新のインストール先:",
-        "mismatch": "この二つが一致していません。更新は普段開かないフォルダーにインストールされ、このコピーはそのまま変わりません。",
-        "appData": "アプリデータ:",
-        "models": "モデル:",
-        "settings": "設定:"
       },
       "pasteDelay": {
         "title": "貼り付け遅延",

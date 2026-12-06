@@ -131,15 +131,7 @@
     }
   },
   "onboarding": {
-    "subtitle": "首先，請選擇一種模型",
     "recommended": "推薦",
-    "installed": {
-      "title": "你已經安裝了模型",
-      "description_one": "我們在你的裝置上發現了 {{count}} 個轉錄模型。要繼續使用還是下載新的？",
-      "description_other": "我們在你的裝置上發現了 {{count}} 個轉錄模型。要繼續使用還是下載新的？",
-      "continue": "使用現有模型",
-      "downloadNew": "下載新模型"
-    },
     "download": "下載",
     "downloading": "下載中...",
     "customModelDescription": "官方不支援",
@@ -362,16 +354,11 @@
         "body": "最後的點綴：在淺色與深色主題間切換。頂列就這些啦！🎨"
       }
     },
-    "chooseLanguage": "您要用哪種語言來聽寫？",
     "otherLanguage": "其他語言…",
     "why": {
       "specialist": "這個模型是專為{{language}}打造的，比通用模型更準，下載也更快。",
       "balanced": "對{{language}}來說，它在準確度、速度和下載體積之間最平衡。"
     },
-    "changeLater": "你隨時可以在設定裡更換模型。",
-    "showOtherModels_one": "查看另一個模型",
-    "showOtherModels_other": "查看其他 {{count}} 個模型",
-    "hideOtherModels": "隱藏其他模型",
     "first": {
       "next": "下一步",
       "back": "返回",
@@ -903,17 +890,6 @@
         "title": "鍵盤實作",
         "description": "選擇鍵盤快捷鍵的後端",
         "bindingsReset": "鍵盤快捷鍵不相容，已重設為預設值"
-      },
-      "paths": {
-        "title": "檔案位置",
-        "description": "VoCript 把你的資料放在哪裡，以及這一份裝在哪裡",
-        "logs": "日誌：",
-        "runningFrom": "執行位置：",
-        "updatesGoTo": "更新安裝到：",
-        "mismatch": "這兩個位置不一致：更新會裝到你從來不打開的資料夾，而你正在用的這一份原封不動。",
-        "appData": "應用程式資料:",
-        "models": "模型:",
-        "settings": "設定:"
       },
       "pasteDelay": {
         "title": "貼上延遲",

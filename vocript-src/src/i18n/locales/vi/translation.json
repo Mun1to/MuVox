@@ -131,15 +131,7 @@
     }
   },
   "onboarding": {
-    "subtitle": "Để bắt đầu, hãy chọn một mô hình chuyển đổi giọng nói",
     "recommended": "Đề xuất",
-    "installed": {
-      "title": "Bạn đã có các mô hình được cài đặt",
-      "description_one": "Chúng tôi tìm thấy {{count}} mô hình phiên âm đã có trên thiết bị của bạn. Tiếp tục với nó hay tải về mô hình mới?",
-      "description_other": "Chúng tôi tìm thấy {{count}} mô hình phiên âm đã có trên thiết bị của bạn. Tiếp tục với chúng hay tải về mô hình mới?",
-      "continue": "Tiếp tục với những gì đang có",
-      "downloadNew": "Tải về mô hình mới"
-    },
     "download": "Tải xuống",
     "downloading": "Đang tải xuống...",
     "customModelDescription": "Không được hỗ trợ chính thức",
@@ -362,16 +354,11 @@
         "body": "Và nét cuối: chuyển giữa giao diện sáng và tối. Vậy là hết thanh tiêu đề! 🎨"
       }
     },
-    "chooseLanguage": "Bạn sẽ đọc chính tả bằng ngôn ngữ nào?",
     "otherLanguage": "Ngôn ngữ khác…",
     "why": {
       "specialist": "Mô hình này được làm riêng cho {{language}}, nên chính xác hơn các mô hình đa dụng và tải về cũng nhanh hơn.",
       "balanced": "Đây là lựa chọn cân bằng nhất giữa độ chính xác, tốc độ và dung lượng tải về cho {{language}}."
     },
-    "changeLater": "Bạn có thể đổi mô hình bất cứ lúc nào trong Cài đặt.",
-    "showOtherModels_one": "Xem mô hình còn lại",
-    "showOtherModels_other": "Xem {{count}} mô hình còn lại",
-    "hideOtherModels": "Ẩn các mô hình khác",
     "first": {
       "next": "Tiếp",
       "back": "Quay lại",
@@ -903,17 +890,6 @@
         "title": "Triển khai bàn phím",
         "description": "Chọn hệ thống xử lý phím tắt.",
         "bindingsReset": "Các phím tắt không tương thích và đã được đặt lại về mặc định"
-      },
-      "paths": {
-        "title": "Vị trí tệp",
-        "description": "Nơi VoCript lưu dữ liệu của bạn và nơi bản này được cài đặt",
-        "logs": "Nhật ký:",
-        "runningFrom": "Đang chạy từ:",
-        "updatesGoTo": "Bản cập nhật được cài vào:",
-        "mismatch": "Hai đường dẫn này không khớp: bản cập nhật sẽ được cài vào thư mục bạn không bao giờ mở, còn bản này vẫn y nguyên.",
-        "appData": "Dữ liệu ứng dụng:",
-        "models": "Mô hình:",
-        "settings": "Cài đặt:"
       },
       "pasteDelay": {
         "title": "Độ trễ dán",

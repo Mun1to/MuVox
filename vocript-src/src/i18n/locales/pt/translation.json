@@ -131,15 +131,7 @@
     }
   },
   "onboarding": {
-    "subtitle": "Para começar, escolha um modelo de transcrição",
     "recommended": "Recomendado",
-    "installed": {
-      "title": "Você já tem modelos instalados",
-      "description_one": "Encontramos {{count}} modelo de transcrição já no seu dispositivo. Continuar com ele ou baixar um novo?",
-      "description_other": "Encontramos {{count}} modelos de transcrição já no seu dispositivo. Continuar com eles ou baixar um novo?",
-      "continue": "Continuar com o que tenho",
-      "downloadNew": "Baixar um novo"
-    },
     "download": "Baixar",
     "downloading": "Baixando...",
     "customModelDescription": "Não suportado oficialmente",
@@ -362,16 +354,11 @@
         "body": "E o toque final: alterna entre tema claro e escuro. E este é todo o cabeçalho! 🎨"
       }
     },
-    "chooseLanguage": "Em que idioma você vai ditar?",
     "otherLanguage": "Outro idioma…",
     "why": {
       "specialist": "Este foi feito de propósito para {{language}}, por isso acerta mais do que os modelos genéricos e descarrega mais depressa.",
       "balanced": "É o melhor equilíbrio entre precisão, velocidade e tamanho de descarga para {{language}}."
     },
-    "changeLater": "Podes trocar de modelo quando quiseres, nas definições.",
-    "showOtherModels_one": "Ver o outro modelo",
-    "showOtherModels_other": "Ver os outros {{count}} modelos",
-    "hideOtherModels": "Ocultar os outros modelos",
     "first": {
       "next": "Seguinte",
       "back": "Voltar",
@@ -903,17 +890,6 @@
         "title": "Implementação do Teclado",
         "description": "Escolha o sistema responsável pelos atalhos de teclado.",
         "bindingsReset": "Os atalhos de teclado eram incompatíveis e foram redefinidos para os padrões"
-      },
-      "paths": {
-        "title": "Localização dos arquivos",
-        "description": "Onde o VoCript guarda seus dados e onde esta cópia está instalada",
-        "logs": "Registros:",
-        "runningFrom": "Executando de:",
-        "updatesGoTo": "As atualizações são instaladas em:",
-        "mismatch": "Estes dois não coincidem: uma atualização seria instalada em uma pasta que você nunca abre, e esta cópia ficaria exatamente igual.",
-        "appData": "Dados do App:",
-        "models": "Modelos:",
-        "settings": "Configurações:"
       },
       "pasteDelay": {
         "title": "Atraso de colagem",

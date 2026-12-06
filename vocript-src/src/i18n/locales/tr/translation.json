@@ -131,15 +131,7 @@
     }
   },
   "onboarding": {
-    "subtitle": "Başlamak için bir transkripsiyon modeli seçin",
     "recommended": "Önerilen",
-    "installed": {
-      "title": "Zaten yüklü modelleriniz var",
-      "description_one": "Cihazınızda {{count}} transkripsiyon modeli bulduk. Bununla devam mı etmek istersiniz, yoksa yenisini mi indirmek?",
-      "description_other": "Cihazınızda {{count}} transkripsiyon modeli bulduk. Bunlarla devam mı etmek istersiniz, yoksa yenisini mi indirmek?",
-      "continue": "Mevcut olanlarla devam et",
-      "downloadNew": "Yeni bir tane indir"
-    },
     "download": "İndir",
     "downloading": "İndiriliyor...",
     "customModelDescription": "Resmi olarak desteklenmiyor",
@@ -362,16 +354,11 @@
         "body": "Ve son dokunuş: açık ve koyu tema arasında geçiş yap. İşte tüm başlık bu kadar! 🎨"
       }
     },
-    "chooseLanguage": "Hangi dilde dikte edeceksiniz?",
     "otherLanguage": "Başka bir dil…",
     "why": {
       "specialist": "Bu model özellikle {{language}} için yapıldı; genel amaçlı modellerden daha isabetli ve daha hızlı iniyor.",
       "balanced": "{{language}} için doğruluk, hız ve indirme boyutu arasındaki en iyi dengeyi kuruyor."
     },
-    "changeLater": "Modeli istediğin zaman Ayarlar'dan değiştirebilirsin.",
-    "showOtherModels_one": "Diğer modeli göster",
-    "showOtherModels_other": "Diğer {{count}} modeli göster",
-    "hideOtherModels": "Diğer modelleri gizle",
     "first": {
       "next": "İleri",
       "back": "Geri",
@@ -903,17 +890,6 @@
         "title": "Klavye Uygulaması",
         "description": "Klavye kısayolları için kullanılacak altyapıyı seçin.",
         "bindingsReset": "Klavye kısayolları uyumsuzdu ve varsayılan ayarlara sıfırlandı"
-      },
-      "paths": {
-        "title": "Dosyaların konumu",
-        "description": "VoCript verilerinizi nerede tutuyor ve bu kopya nereye kurulu",
-        "logs": "Günlükler:",
-        "runningFrom": "Şuradan çalışıyor:",
-        "updatesGoTo": "Güncellemeler şuraya kurulur:",
-        "mismatch": "Bu ikisi uyuşmuyor: güncelleme hiç açmadığınız bir klasöre kurulur ve bu kopya olduğu gibi kalır.",
-        "appData": "Uygulama Verileri:",
-        "models": "Modeller:",
-        "settings": "Ayarlar:"
       },
       "pasteDelay": {
         "title": "Yapıştırma gecikmesi",
