@@ -108,25 +108,41 @@ pub fn save_text_file(path: String, content: String) -> Result<(), String> {
 
 /// Save a PNG drawn by the frontend (the shareable streak card) to a path the
 /// user chose in the save dialog. Arrives as base64 because a `Vec<u8>` would
-/// cross the bridge as a JSON array of numbers, four times the size. Refuses
-/// anything that is not a `.png` holding PNG bytes: this writes wherever it is
-/// told, so it should only ever write what it exists for. `async` so decoding
-/// and writing a few MB runs off the main thread and cannot freeze the window.
+/// cross the bridge as a JSON array of numbers, four times the size. Only ever
+/// writes a `.png` holding PNG bytes: this writes wherever it is told, so it
+/// should only ever write what it exists for. `async` so decoding and writing
+/// a few MB runs off the main thread and cannot freeze the window.
 #[tauri::command(async)]
 #[specta::specta]
 pub fn save_png_file(path: String, png_base64: String) -> Result<(), String> {
     use base64::{engine::general_purpose::STANDARD, Engine as _};
 
-    if !path.to_lowercase().ends_with(".png") {
-        return Err("Only .png files can be saved here".to_string());
-    }
     let bytes = STANDARD
         .decode(png_base64.as_bytes())
         .map_err(|e| format!("Not valid base64: {}", e))?;
     if !bytes.starts_with(b"\x89PNG\r\n\x1a\n") {
         return Err("Not a PNG image".to_string());
     }
-    std::fs::write(&path, bytes).map_err(|e| format!("Failed to save file: {}", e))
+    std::fs::write(png_destination(path), bytes).map_err(|e| format!("Failed to save file: {}", e))
+}
+
+/// The file the card is written to. A name ending in `.png` is used as it is:
+/// the save dialog already asked before replacing it. Any other name gets
+/// `.png` added here, and the dialog never asked about that name, so an
+/// existing file is not replaced: the card goes to the first free
+/// `name (2).png`, `name (3).png`... GTK's dialog (Linux) is the one that
+/// returns names without the extension; Windows and macOS add it themselves.
+fn png_destination(chosen: String) -> std::path::PathBuf {
+    if chosen.to_lowercase().ends_with(".png") {
+        return chosen.into();
+    }
+    let mut candidate = std::path::PathBuf::from(format!("{chosen}.png"));
+    let mut n = 2;
+    while candidate.exists() {
+        candidate = format!("{chosen} ({n}).png").into();
+        n += 1;
+    }
+    candidate
 }
 
 /// Read a UTF-8 text file chosen by the user via the open dialog (e.g. a CSV to
@@ -223,13 +239,54 @@ mod tests {
         assert_eq!(std::fs::read(&path).unwrap(), PNG_1PX);
     }
 
+    /// GTK's save dialog (Linux) hands back the name as typed, without `.png`,
+    /// and it only asked about replacing THAT name. The file actually written
+    /// is never one the dialog did not ask about.
+    #[test]
+    fn a_name_without_png_never_replaces_an_existing_file() {
+        let dir = tempfile::tempdir().unwrap();
+        let earlier = dir.path().join("card.png");
+        std::fs::write(&earlier, b"an earlier card").unwrap();
+        let notes = dir.path().join("notes.txt");
+        std::fs::write(&notes, b"my notes").unwrap();
+
+        let typed = dir.path().join("card");
+        save_png_file(typed.to_string_lossy().into(), STANDARD.encode(PNG_1PX)).unwrap();
+        assert_eq!(std::fs::read(&earlier).unwrap(), b"an earlier card");
+        assert_eq!(
+            std::fs::read(dir.path().join("card (2).png")).unwrap(),
+            PNG_1PX
+        );
+
+        save_png_file(typed.to_string_lossy().into(), STANDARD.encode(PNG_1PX)).unwrap();
+        assert_eq!(
+            std::fs::read(dir.path().join("card (3).png")).unwrap(),
+            PNG_1PX
+        );
+
+        // Any other name only ever gains `.png`: what it named is left alone.
+        save_png_file(notes.to_string_lossy().into(), STANDARD.encode(PNG_1PX)).unwrap();
+        assert_eq!(std::fs::read(&notes).unwrap(), b"my notes");
+        assert_eq!(
+            std::fs::read(dir.path().join("notes.txt.png")).unwrap(),
+            PNG_1PX
+        );
+    }
+
+    /// A name that already ends in `.png` is the one the dialog asked about,
+    /// so replacing it is what the user confirmed.
+    #[test]
+    fn a_png_name_from_the_dialog_is_replaced() {
+        let dir = tempfile::tempdir().unwrap();
+        let chosen = dir.path().join("card.png");
+        std::fs::write(&chosen, b"an earlier card").unwrap();
+        save_png_file(chosen.to_string_lossy().into(), STANDARD.encode(PNG_1PX)).unwrap();
+        assert_eq!(std::fs::read(&chosen).unwrap(), PNG_1PX);
+    }
+
     #[test]
     fn refuses_anything_that_is_not_a_png() {
         let dir = tempfile::tempdir().unwrap();
-        // Right bytes, wrong name: it would overwrite whatever that file is.
-        let txt = dir.path().join("notes.txt");
-        assert!(save_png_file(txt.to_string_lossy().into(), STANDARD.encode(PNG_1PX)).is_err());
-        assert!(!txt.exists());
         // Right name, wrong bytes.
         let fake = dir.path().join("card.png");
         let text = STANDARD.encode(b"not an image");

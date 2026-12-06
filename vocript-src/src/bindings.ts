@@ -1052,9 +1052,10 @@ async saveTextFile(path: string, content: string) : Promise<Result<null, string>
 /**
  * Save a PNG drawn by the frontend (the shareable streak card) to a path the
  * user chose in the save dialog. Arrives as base64 because a `Vec<u8>` would
- * cross the bridge as a JSON array of numbers, four times the size. Refuses
- * anything that is not a `.png` holding PNG bytes: this writes wherever it is
- * told, so it should only ever write what it exists for.
+ * cross the bridge as a JSON array of numbers, four times the size. Only ever
+ * writes a `.png` holding PNG bytes: this writes wherever it is told, so it
+ * should only ever write what it exists for. `async` so decoding and writing
+ * a few MB runs off the main thread and cannot freeze the window.
  */
 async savePngFile(path: string, pngBase64: string) : Promise<Result<null, string>> {
     try {

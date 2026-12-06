@@ -392,12 +392,13 @@ export const ShareCardDialog: React.FC<ShareCardDialogProps> = ({
   const onSave = async () => {
     setBusy(true);
     try {
-      let path = await save({
+      // A name without ".png" gets it in the backend, which also makes sure
+      // that name does not replace a file the dialog never asked about.
+      const path = await save({
         defaultPath: FILE_NAME,
         filters: [{ name: "PNG", extensions: ["png"] }],
       });
       if (!path) return;
-      if (!path.toLowerCase().endsWith(".png")) path += ".png";
       const blob = await exportCard(content, accent);
       const result = await commands.savePngFile(path, await blobToBase64(blob));
       if (result.status === "ok") toast.success(t("today.share.saved"));
