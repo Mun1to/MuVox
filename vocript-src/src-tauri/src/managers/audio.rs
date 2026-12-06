@@ -609,22 +609,36 @@ impl AudioRecordingManager {
     pub fn update_mode(&self, new_mode: MicrophoneMode) -> Result<(), anyhow::Error> {
         let cur_mode = self.mode.lock().unwrap().clone();
 
-        match (cur_mode, &new_mode) {
+        // The mode and the recorder's flag go first, because opening a stream
+        // reads them to decide whether the device starts running or is left
+        // prepared and stopped.
+        let always_capturing = matches!(new_mode, MicrophoneMode::AlwaysOn);
+        *self.mode.lock().unwrap() = new_mode.clone();
+        if let Some(rec) = self.recorder.lock().unwrap().as_ref() {
+            rec.set_always_capturing(always_capturing);
+        }
+
+        match (cur_mode, new_mode) {
             (MicrophoneMode::AlwaysOn, MicrophoneMode::OnDemand) => {
                 if matches!(*self.state.lock().unwrap(), RecordingState::Idle) {
                     self.stop_microphone_stream();
                 }
             }
             (MicrophoneMode::OnDemand, MicrophoneMode::AlwaysOn) => {
-                self.start_microphone_stream()?;
+                // On-demand mode usually leaves the stream open but stopped, and
+                // the recorder only reads the flag above at its next stop(), so
+                // the device used to stay off until the first dictation. It is
+                // rebuilt here, running and on the microphone. A recording under
+                // way is left alone: it is already capturing, and the flag keeps
+                // the device on when it ends.
+                let state = self.state.lock().unwrap();
+                if matches!(*state, RecordingState::Idle) {
+                    self.stop_microphone_stream();
+                    *self.current_source.lock().unwrap() = AudioSource::Microphone;
+                    self.start_microphone_stream()?;
+                }
             }
             _ => {}
-        }
-
-        let always_capturing = matches!(new_mode, MicrophoneMode::AlwaysOn);
-        *self.mode.lock().unwrap() = new_mode;
-        if let Some(rec) = self.recorder.lock().unwrap().as_ref() {
-            rec.set_always_capturing(always_capturing);
         }
         Ok(())
     }
