@@ -643,6 +643,42 @@ impl AudioRecordingManager {
         Ok(())
     }
 
+    /// Always-on mode keeps one stream running between recordings, and it has
+    /// to be the microphone's. After a system-audio recording the open stream is
+    /// the loopback one, and left in place it went on capturing that audio (with
+    /// a target app chosen, that application) until the next microphone
+    /// dictation happened to replace it.
+    ///
+    /// Reopened on its own thread so the transcription waiting on these samples
+    /// does not also wait for a device to open. It holds the state lock while it
+    /// works, so a recording starting meanwhile waits for it, and it gives up if
+    /// one already started, since that recording picked its own source.
+    fn return_to_microphone_if_always_on(&self) {
+        let always_on = matches!(*self.mode.lock().unwrap(), MicrophoneMode::AlwaysOn);
+        let on_microphone = *self.open_source.lock().unwrap() == Some(AudioSource::Microphone);
+        if !always_on || on_microphone {
+            return;
+        }
+
+        let manager = self.clone();
+        std::thread::spawn(move || {
+            let state = manager.state.lock().unwrap();
+            if !matches!(*state, RecordingState::Idle) {
+                return;
+            }
+            manager.stop_microphone_stream();
+            *manager.current_source.lock().unwrap() = AudioSource::Microphone;
+            match manager.start_microphone_stream() {
+                Ok(()) => {
+                    debug!("Always-on mode: back on the microphone after a system-audio capture")
+                }
+                Err(e) => error!(
+                    "Always-on microphone could not be reopened after a system-audio capture: {e}"
+                ),
+            }
+        });
+    }
+
     /* ---------- recording --------------------------------------------------- */
 
     pub fn try_start_recording(&self, binding_id: &str) -> Result<(), String> {
@@ -815,6 +851,8 @@ impl AudioRecordingManager {
                 let on_demand = matches!(*self.mode.lock().unwrap(), MicrophoneMode::OnDemand);
                 if on_demand {
                     self.release_after_recording();
+                } else {
+                    self.return_to_microphone_if_always_on();
                 }
 
                 // Pad if very short
@@ -867,6 +905,8 @@ impl AudioRecordingManager {
             let on_demand = matches!(*self.mode.lock().unwrap(), MicrophoneMode::OnDemand);
             if on_demand {
                 self.release_after_recording();
+            } else {
+                self.return_to_microphone_if_always_on();
             }
         }
     }
