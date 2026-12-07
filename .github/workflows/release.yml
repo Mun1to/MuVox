@@ -27,7 +27,10 @@ jobs:
       - name: Instalar Rust
         uses: dtolnay/rust-toolchain@b725eda525362e7cf34af9a7243cac1e3f01a7ec # stable branch, 2026-11-05
         with:
-          toolchain: stable
+          # Fijado, no "stable": Rust 1.100 cambió la carpeta de compilación y
+          # ort-sys 2.0.0-rc.12 falla al copiar DirectML.dll (rompió la v3.8.1).
+          # Se suelta cuando se suba ort a una versión que lo soporte.
+          toolchain: "1.99.1"
 
       - name: Cache de Rust
         uses: swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
@@ -193,7 +196,10 @@ jobs:
       - name: Instalar Rust
         uses: dtolnay/rust-toolchain@b725eda525362e7cf34af9a7243cac1e3f01a7ec # stable branch, 2026-11-05
         with:
-          toolchain: stable
+          # Fijado, no "stable": Rust 1.100 cambió la carpeta de compilación y
+          # ort-sys 2.0.0-rc.12 falla al copiar DirectML.dll (rompió la v3.8.1).
+          # Se suelta cuando se suba ort a una versión que lo soporte.
+          toolchain: "1.99.1"
 
       - name: Cache de Rust
         uses: swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
@@ -305,7 +311,10 @@ jobs:
       - name: Instalar Rust
         uses: dtolnay/rust-toolchain@b725eda525362e7cf34af9a7243cac1e3f01a7ec # stable branch, 2026-11-05
         with:
-          toolchain: stable
+          # Fijado, no "stable": Rust 1.100 cambió la carpeta de compilación y
+          # ort-sys 2.0.0-rc.12 falla al copiar DirectML.dll (rompió la v3.8.1).
+          # Se suelta cuando se suba ort a una versión que lo soporte.
+          toolchain: "1.99.1"
 
       - name: Cache de Rust
         uses: swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
